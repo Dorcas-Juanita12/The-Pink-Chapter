@@ -1,2 +1,1 @@
-// Fill in after creating your free Supabase project (see SETUP.md). Both values are safe to publish.
-window.PINK_CONFIG = { supabaseUrl: '', supabaseAnonKey: '', redirectUrl: '' };
+window.PINK_CONFIG = { supabaseUrl: 'https://pmivjkzgfgwhmehztssu.supabase.co', supabaseAnonKey: 'sb_publishable_BBgTyMIhcE037bhYPQb1fw_v4vYjChk', redirectUrl: 'https://dorcas-juanita12.github.io/The-Pink-Chapter/' };
